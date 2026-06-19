@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nadwa Aulia Azzahra · CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        /* ===== RESET & BASE ===== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --pink-50: #fdf2f8;
+            --pink-100: #fce7f3;
+            --pink-200: #fbcfe8;
+            --pink-300: #f9a8d4;
+            --pink-400: #f472b6;
+            --pink-500: #ec4899;
+            --pink-600: #db2777;
+            --purple-50: #faf5ff;
+            --purple-100: #f3e8ff;
+            --purple-200: #e9d5ff;
+            --purple-300: #d8b4fe;
+            --purple-400: #c084fc;
+            --purple-500: #a855f7;
+            --purple-600: #9333ea;
+            --purple-700: #7e22ce;
+            --white: #ffffff;
+            --gray-50: #f9fafb;
+            --gray-100: #f3f4f6;
+            --gray-200: #e5e7eb;
+            --gray-300: #d1d5db;
+            --gray-400: #9ca3af;
+            --gray-500: #6b7280;
+            --gray-600: #4b5563;
+            --gray-700: #374151;
+            --gray-800: #1f2937;
+            --gray-900: #111827;
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --radius-sm: 8px;
+            --radius: 12px;
+            --radius-md: 16px;
+            --radius-lg: 20px;
+            --radius-xl: 24px;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #fdf2f8 0%, #faf5ff 30%, #fce7f3 60%, #f3e8ff 100%);
+            background-attachment: fixed;
+            color: var(--gray-800);
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* ===== SCROLLBAR ===== */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--pink-50);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, var(--pink-300), var(--purple-300));
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, var(--pink-400), var(--purple-400));
+        }
+
+        /* ===== CONTAINER ===== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        /* ===== DECORATIVE BACKGROUND ELEMENTS ===== */
+        .bg-decoration {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .bg-decoration .circle {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.15;
+            animation: float 20s ease-in-out infinite;
+        }
+
+        .bg-decoration .circle:nth-child(1) {
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, var(--pink-300), transparent);
+            top: -100px;
+            right: -100px;
+            animation-delay: 0s;
+        }
+
+        .bg-decoration .circle:nth-child(2) {
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, var(--purple-300), transparent);
+            bottom: -50px;
+            left: -80px;
+            animation-delay: -5s;
+        }
+
+        .bg-decoration .circle:nth-child(3) {
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, var(--pink-200), transparent);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation-delay: -10s;
+        }
+
+        .bg-decoration .circle:nth-child(4) {
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(circle, var(--purple-200), transparent);
+            top: 20%;
+            right: 10%;
+            animation-delay: -15s;
+        }
+
+        @keyframes float {
+            0%,
+            100% {
+                transform: translate(0, 0) scale(1);
+            }
+            25% {
+                transform: translate(30px, -30px) scale(1.05);
+            }
+            50% {
+                transform: translate(-20px, 20px) scale(0.95);
+            }
+            75% {
+                transform: translate(20px, 30px) scale(1.02);
+            }
+        }
+
+        /* ===== SAKURA PETALS ===== */
+        .sakura-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .petal {
+            position: absolute;
+            top: -20px;
+            width: 12px;
+            height: 12px;
+            background: var(--pink-300);
+            border-radius: 50% 0 50% 0;
+            opacity: 0.4;
+            animation: fall linear infinite;
+        }
+
+        .petal:nth-child(odd) {
+            background: var(--purple-300);
+            border-radius: 0 50% 0 50%;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-20px) rotate(0deg) scale(1);
+                opacity: 0.4;
+            }
+            100% {
+                transform: translateY(110vh) rotate(720deg) scale(0.3);
+                opacity: 0;
+            }
+        }
+
+        /* ===== MAIN CONTENT ===== */
+        .main-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* ===== BENTO GRID ===== */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 20px;
+            padding: 20px 0 60px;
+        }
+
+        .bento-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: var(--radius-lg);
+            padding: 28px 24px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bento-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-400), var(--purple-400), var(--pink-300));
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .bento-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(244, 114, 182, 0.3);
+            background: rgba(255, 255, 255, 0.9);
+        }
+
+        .bento-card:hover::before {
+            opacity: 1;
+        }
+
+        /* ===== CARD SIZES ===== */
+        .card-span-3 {
+            grid-column: span 3;
+        }
+        .card-span-4 {
+            grid-column: span 4;
+        }
+        .card-span-5 {
+            grid-column: span 5;
+        }
+        .card-span-6 {
+            grid-column: span 6;
+        }
+        .card-span-7 {
+            grid-column: span 7;
+        }
+        .card-span-8 {
+            grid-column: span 8;
+        }
+        .card-span-9 {
+            grid-column: span 9;
+        }
+        .card-span-12 {
+            grid-column: span 12;
+        }
+
+        /* ===== HERO ===== */
+        .hero-card {
+            background: linear-gradient(135deg, rgba(244, 114, 182, 0.15), rgba(168, 85, 247, 0.15));
+            border: 1px solid rgba(244, 114, 182, 0.2);
+            padding: 36px 32px;
+        }
+
+        .hero-card::before {
+            background: linear-gradient(90deg, var(--pink-400), var(--purple-500), var(--pink-400));
+            opacity: 1;
+            height: 4px;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, var(--pink-100), var(--purple-100));
+            color: var(--purple-700);
+            padding: 6px 16px;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            width: fit-content;
+            border: 1px solid rgba(168, 85, 247, 0.2);
+        }
+
+        .hero-badge i {
+            font-size: 0.7rem;
+        }
+
+        .hero-name {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--pink-600), var(--purple-600), var(--pink-500));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.15;
+        }
+
+        .hero-title {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            color: var(--gray-600);
+            font-weight: 400;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .hero-title .separator {
+            color: var(--pink-300);
+            font-weight: 300;
+        }
+
+        .hero-tagline {
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            font-weight: 500;
+            color: var(--gray-700);
+            margin-top: 4px;
+        }
+
+        .hero-tagline .emoji {
+            font-style: normal;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 8px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 24px;
+            border-radius: 100px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--pink-500), var(--purple-500));
+            color: white;
+            box-shadow: 0 4px 15px rgba(236, 72, 153, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(236, 72, 153, 0.4);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--purple-600);
+            border: 2px solid var(--purple-300);
+        }
+
+        .btn-outline:hover {
+            background: rgba(168, 85, 247, 0.1);
+            border-color: var(--purple-400);
+            transform: translateY(-2px);
+        }
+
+        /* ===== SECTION HEADERS ===== */
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .section-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .section-icon.pink {
+            background: linear-gradient(135deg, var(--pink-100), var(--pink-200));
+            color: var(--pink-600);
+        }
+
+        .section-icon.purple {
+            background: linear-gradient(135deg, var(--purple-100), var(--purple-200));
+            color: var(--purple-600);
+        }
+
+        .section-icon.gradient {
+            background: linear-gradient(135deg, var(--pink-100), var(--purple-100));
+            color: var(--purple-600);
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--gray-800);
+        }
+
+        /* ===== ABOUT ===== */
+        .about-text {
+            color: var(--gray-600);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        /* ===== EDUCATION ===== */
+        .education-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .edu-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 14px 16px;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: var(--radius);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            transition: var(--transition);
+        }
+
+        .edu-item:hover {
+            background: rgba(255, 255, 255, 0.8);
+            transform: translateX(4px);
+        }
+
+        .edu-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--pink-400), var(--purple-400));
+            margin-top: 6px;
+            flex-shrink: 0;
+        }
+
+        .edu-info h4 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--gray-800);
+        }
+
+        .edu-info p {
+            font-size: 0.85rem;
+            color: var(--gray-500);
+        }
+
+        .edu-info .edu-note {
+            font-size: 0.8rem;
+            color: var(--pink-500);
+            font-weight: 500;
+            font-style: italic;
+        }
+
+        /* ===== SKILLS ===== */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 10px;
+        }
+
+        .skill-tag {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 14px;
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid rgba(244, 114, 182, 0.15);
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--gray-700);
+            transition: var(--transition);
+        }
+
+        .skill-tag:hover {
+            background: linear-gradient(135deg, var(--pink-50), var(--purple-50));
+            border-color: var(--pink-300);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .skill-tag i {
+            color: var(--pink-500);
+            font-size: 0.9rem;
+        }
+
+        /* ===== CERTIFICATES ===== */
+        .cert-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 16px;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: var(--radius);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            transition: var(--transition);
+        }
+
+        .cert-item:hover {
+            background: rgba(255, 255, 255, 0.8);
+            transform: translateX(4px);
+        }
+
+        .cert-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: var(--radius-sm);
+            background: linear-gradient(135deg, var(--pink-100), var(--purple-100));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--purple-600);
+            flex-shrink: 0;
+        }
+
+        .cert-info h4 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--gray-800);
+        }
+
+        .cert-info p {
+            font-size: 0.82rem;
+            color: var(--gray-500);
+        }
+
+        /* ===== CONTACT ===== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 12px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 16px;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: var(--radius);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            color: var(--gray-700);
+            transition: var(--transition);
+        }
+
+        .contact-item:hover {
+            background: rgba(255, 255, 255, 0.8);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+            border-color: var(--pink-200);
+        }
+
+        .contact-item .contact-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .contact-item .contact-icon.email {
+            background: #fce4ec;
+            color: #e91e63;
+        }
+        .contact-item .contact-icon.whatsapp {
+            background: #e8f5e9;
+            color: #25d366;
+        }
+        .contact-item .contact-icon.instagram {
+            background: #f3e5f5;
+            color: #e4405f;
+        }
+        .contact-item .contact-icon.github {
+            background: #ede7f6;
+            color: #333;
+        }
+
+        .contact-item .contact-label {
+            font-size: 0.8rem;
+            color: var(--gray-400);
+            display: block;
+            line-height: 1.2;
+        }
+
+        .contact-item .contact-value {
+            font-size: 0.88rem;
+            font-weight: 500;
+            color: var(--gray-700);
+            word-break: break-all;
+        }
+
+        /* ===== CAREER OBJECTIVE ===== */
+        .objective-text {
+            color: var(--gray-600);
+            font-size: 0.95rem;
+            line-height: 1.8;
+            font-style: italic;
+            padding: 4px 0;
+        }
+
+        .objective-text::before {
+            content: '\201C';
+            font-size: 2.5rem;
+            line-height: 0;
+            vertical-align: -0.4em;
+            color: var(--pink-300);
+            font-family: 'Playfair Display', serif;
+            margin-right: 4px;
+        }
+
+        .objective-text::after {
+            content: '\201D';
+            font-size: 2.5rem;
+            line-height: 0;
+            vertical-align: -0.2em;
+            color: var(--pink-300);
+            font-family: 'Playfair Display', serif;
+            margin-left: 4px;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            text-align: center;
+            padding: 20px 0 40px;
+            color: var(--gray-400);
+            font-size: 0.85rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .footer .heart {
+            color: var(--pink-400);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .bento-grid {
+                gap: 16px;
+            }
+            .card-span-3,
+            .card-span-4,
+            .card-span-5,
+            .card-span-6,
+            .card-span-7,
+            .card-span-8,
+            .card-span-9 {
+                grid-column: span 6;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 12px;
+            }
+            .bento-grid {
+                gap: 14px;
+                padding: 12px 0 40px;
+            }
+            .bento-card {
+                padding: 20px 18px;
+                border-radius: var(--radius-md);
+            }
+            .card-span-3,
+            .card-span-4,
+            .card-span-5,
+            .card-span-6,
+            .card-span-7,
+            .card-span-8,
+            .card-span-9 {
+                grid-column: span 12;
+            }
+            .hero-card {
+                padding: 28px 20px;
+            }
+            .hero-name {
+                font-size: 1.8rem;
+            }
+            .skills-grid {
+                grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .section-title {
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 8px;
+            }
+            .bento-grid {
+                gap: 10px;
+                padding: 8px 0 30px;
+            }
+            .bento-card {
+                padding: 16px 14px;
+                border-radius: var(--radius);
+            }
+            .hero-name {
+                font-size: 1.5rem;
+            }
+            .hero-tagline {
+                font-size: 1rem;
+            }
+            .hero-actions {
+                flex-direction: column;
+            }
+            .btn {
+                justify-content: center;
+                width: 100%;
+            }
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .bento-card {
+            animation: fadeInUp 0.6s ease forwards;
+            opacity: 0;
+        }
+
+        .bento-card:nth-child(1) {
+            animation-delay: 0.05s;
+        }
+        .bento-card:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+        .bento-card:nth-child(3) {
+            animation-delay: 0.15s;
+        }
+        .bento-card:nth-child(4) {
+            animation-delay: 0.2s;
+        }
+        .bento-card:nth-child(5) {
+            animation-delay: 0.25s;
+        }
+        .bento-card:nth-child(6) {
+            animation-delay: 0.3s;
+        }
+        .bento-card:nth-child(7) {
+            animation-delay: 0.35s;
+        }
+        .bento-card:nth-child(8) {
+            animation-delay: 0.4s;
+        }
+        .bento-card:nth-child(9) {
+            animation-delay: 0.45s;
+        }
+        .bento-card:nth-child(10) {
+            animation-delay: 0.5s;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== DECORATIVE BACKGROUND ===== -->
+    <div class="bg-decoration">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <!-- ===== SAKURA PETALS ===== -->
+    <div class="sakura-container" id="sakuraContainer"></div>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+        <div class="container">
+            <div class="bento-grid">
+
+                <!-- ===== HERO ===== -->
+                <div class="bento-card hero-card card-span-12">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <i class="fas fa-sparkles"></i>
+                            CV · Portfolio
+                            <i class="fas fa-sparkles"></i>
+                        </div>
+                        <h1 class="hero-name">Nadwa Aulia Azzahra</h1>
+                        <div class="hero-title">
+                            <span>Student</span>
+                            <span class="separator">•</span>
+                            <span>Editor</span>
+                            <span class="separator">•</span>
+                            <span>Computer Systems</span>
+                        </div>
+                        <div class="hero-tagline">
+                            Crafting Ideas Through Technology & Creativity <span class="emoji">✨</span>
+                        </div>
+                        <div class="hero-actions">
+                            <a href="#contact" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Contact Me
+                            </a>
+                            <a href="#about" class="btn btn-outline">
+                                <i class="fas fa-user"></i> About Me
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== ABOUT ME ===== -->
+                <div class="bento-card card-span-7" id="about">
+                    <div class="section-header">
+                        <div class="section-icon pink">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h2 class="section-title">About Me</h2>
+                    </div>
+                    <p class="about-text">
+                        Saya adalah mahasiswa Sistem Komputer di Universitas Pamulang yang memiliki minat dalam bidang teknologi, editing, dan media digital. Saya senang mempelajari hal-hal baru, mengembangkan keterampilan di bidang komputer, serta menciptakan konten visual yang menarik melalui proses editing. Saya memiliki kemampuan untuk bekerja secara mandiri maupun dalam tim, serta selalu berusaha memberikan hasil terbaik dalam setiap tugas dan proyek yang saya kerjakan.
+                    </p>
+                </div>
+
+                <!-- ===== CAREER OBJECTIVE ===== -->
+                <div class="bento-card card-span-5">
+                    <div class="section-header">
+                        <div class="section-icon gradient">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h2 class="section-title">Career Objective</h2>
+                    </div>
+                    <p class="objective-text">
+                        Menjadi seorang profesional di bidang teknologi informasi yang mampu mengembangkan kemampuan teknis dan kreatif secara berkelanjutan, serta memberikan kontribusi positif melalui inovasi dan pemanfaatan teknologi digital.
+                    </p>
+                </div>
+
+                <!-- ===== EDUCATION ===== -->
+                <div class="bento-card card-span-6">
+                    <div class="section-header">
+                        <div class="section-icon purple">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h2 class="section-title">Education</h2>
+                    </div>
+                    <div class="education-list">
+                        <div class="edu-item">
+                            <div class="edu-dot"></div>
+                            <div class="edu-info">
+                                <h4>SD Negeri Ranjeng</h4>
+                                <p>Pendidikan Dasar</p>
+                            </div>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-dot"></div>
+                            <div class="edu-info">
+                                <h4>SMP Negeri 2 Ciruas</h4>
+                                <p>Pendidikan Menengah Pertama</p>
+                            </div>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-dot"></div>
+                            <div class="edu-info">
+                                <h4>SMA Negeri 1 Ciruas</h4>
+                                <p>Pendidikan Menengah Atas</p>
+                            </div>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-dot"></div>
+                            <div class="edu-info">
+                                <h4>Universitas Pamulang</h4>
+                                <p>Sistem Komputer</p>
+                                <span class="edu-note">Sedang Menempuh Pendidikan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== SKILLS ===== -->
+                <div class="bento-card card-span-6">
+                    <div class="section-header">
+                        <div class="section-icon pink">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h2 class="section-title">Skills</h2>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-tag"><i class="fas fa-video"></i> Video Editing</div>
+                        <div class="skill-tag"><i class="fas fa-file-alt"></i> Microsoft Office</div>
+                        <div class="skill-tag"><i class="fas fa-desktop"></i> Computer Systems</div>
+                        <div class="skill-tag"><i class="fab fa-html5"></i> HTML & CSS Dasar</div>
+                        <div class="skill-tag"><i class="fas fa-paint-brush"></i> Content Creation</div>
+                        <div class="skill-tag"><i class="fas fa-users"></i> Teamwork</div>
+                        <div class="skill-tag"><i class="fas fa-comments"></i> Communication</div>
+                        <div class="skill-tag"><i class="fas fa-lightbulb"></i> Problem Solving</div>
+                    </div>
+                </div>
+
+                <!-- ===== CERTIFICATES ===== -->
+                <div class="bento-card card-span-4">
+                    <div class="section-header">
+                        <div class="section-icon purple">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h2 class="section-title">Certificates</h2>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-icon">
+                            <i class="fas fa-scroll"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Sertifikat Seminar</h4>
+                            <p>Seminar Akademik dan Pengembangan Diri</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== CONTACT ===== -->
+                <div class="bento-card card-span-8" id="contact">
+                    <div class="section-header">
+                        <div class="section-icon gradient">
+                            <i class="fas fa-address-book"></i>
+                        </div>
+                        <h2 class="section-title">Contact</h2>
+                    </div>
+                    <div class="contact-grid">
+                        <a href="mailto:nadwaaull6@gmail.com" class="contact-item">
+                            <div class="contact-icon email"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">nadwaaull6@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/62895415723549" target="_blank" class="contact-item">
+                            <div class="contact-icon whatsapp"><i class="fab fa-whatsapp"></i></div>
+                            <div>
+                                <span class="contact-label">WhatsApp</span>
+                                <span class="contact-value">0895415723549</span>
+                            </div>
+                        </a>
+                        <a href="https://instagram.com/@nadwauliaa_" target="_blank" class="contact-item">
+                            <div class="contact-icon instagram"><i class="fab fa-instagram"></i></div>
+                            <div>
+                                <span class="contact-label">Instagram</span>
+                                <span class="contact-value">@nadwauliaa_</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/nadwaaull6-droid" target="_blank" class="contact-item">
+                            <div class="contact-icon github"><i class="fab fa-github"></i></div>
+                            <div>
+                                <span class="contact-label">GitHub</span>
+                                <span class="contact-value">nadwaaull6-droid</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ===== FOOTER ===== -->
+            <div class="footer">
+                Made with <span class="heart">♥</span> by Nadwa Aulia Azzahra &middot; 2026
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SAKURA PETALS SCRIPT ===== -->
+    <script>
+        // Create falling sakura petals
+        (function createPetals() {
+            const container = document.getElementById('sakuraContainer');
+            const petalCount = 20;
+
+            for (let i = 0; i < petalCount; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'petal';
+                const size = 8 + Math.random() * 10;
+                petal.style.width = size + 'px';
+                petal.style.height = size + 'px';
+                petal.style.left = Math.random() * 100 + '%';
+                petal.style.animationDuration = 8 + Math.random() * 12 + 's';
+                petal.style.animationDelay = Math.random() * 15 + 's';
+                petal.style.opacity = 0.2 + Math.random() * 0.3;
+                container.appendChild(petal);
+            }
+        })();
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
